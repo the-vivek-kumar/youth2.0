@@ -1,0 +1,202 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(238, 229, 216);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+nav{
+    height: 80px;
+    width: 100%;
+    background-color:antiquewhite;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.left{
+    height: 80px;
+    width: 220px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+}
+
+.left img{
+    height: 100%;
+    width: 250px;
+}
+
+.right {
+    height: 75px;
+    /* width: 900px; */
+    /* background-color: aqua;  */
+    /* margin-left: 00px;  */
+}
+ 
+ul{
+    list-style-type: none;
+    text-align: center;
+}
+
+ul li{
+    display: inline-block;
+    position: relative;
+
+}
+
+ul li a {
+    display: block;
+    padding: 20px 25px;
+    font-size: 20px;
+    color: #950909;
+    text-decoration: none;
+    text-align: center;
+}
+
+ul li ul.dropdown li{
+    display: block;
+    /* background-color: #333;  */
+    /* margin-top: 10px; */
+}
+
+ul li ul.dropdown{
+    width: 150px;
+    background-color:rgb(206, 194, 175) ;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+
+ul li:hover ul.dropdown{
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+#img{
+    margin-top: 40px;
+    margin-left: 0.1%;
+    width: 100%;
+
+}
+
+#content{
+    height: 100%;
+    width: 70%;
+    background-color: rgb(238, 229, 216);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    /* margin-top: -10px; */
+    /* border: 2px solid black; */
+}
+
+#inner-img{
+    margin-top: 40px;
+    height: 140px;
+    width: 140px;
+}
+
+h1{
+    color: rgb(21, 43, 114);
+    font-family:'Times New Roman', Times, serif;
+    font-size: 280%;
+}
+
+p{
+    text-align: justify;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    word-spacing: 5px;
+    margin-top: -10px;
+}
+
+#foot{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+#main-logo{
+    height: 70px;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    /* align-items: center; */
+    flex-wrap: wrap;
+    margin-top: 90px;
+}
+
+
+.logo{
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+h6{
+    margin-top: 30px;
+    margin-left: -20px;
+}
+#mini-logo{
+    margin-top: 0px;
+    height: 70px;
+    width: 20%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content:space-evenly;
+    /* align-items:normal; */
+    /* flex-wrap: wrap; */
+    /* border: 2px solid black; */
+    padding: -30px;
+}
+
+.bt-logo{
+    height: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+     /* padding: 30px; */
+}
+
+hr{
+    /* height: 2px;
+    background-color: rgb(0, 0, 0); */
+    display: block;
+    border: 1px solid rgb(145, 132, 108);
+    width: 94%;
+    margin-top: 100px;
+}
+
+#footer{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

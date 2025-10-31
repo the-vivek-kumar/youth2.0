@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    height: 80px;
+    width: 100%;
+    background-color:antiquewhite;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.left{
+    height: 80px;
+    width: 220px;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+}
+
+.left img{
+    height: 100%;
+    width: 250px;
+}
+
+.right {
+    height: 80px;
+    /* width: 900px; */
+    /* background-color: aqua;  */
+    margin-left: 110px; 
+}
+ 
+ul{
+    list-style-type: none;
+    text-align: center;
+}
+
+ul li{
+    display: inline-block;
+    position: relative;
+
+}
+
+ul li a {
+    display: block;
+    padding: 20px 25px;
+    font-size: 20px;
+    color: #950909;
+    text-decoration: none;
+    text-align: center;
+}
+
+ul li ul.dropdown li{
+    display: block;
+    /* background-color: #333;  */
+    /* margin-top: 10px; */
+}
+
+ul li ul.dropdown{
+    width: 150px;
+    background-color:rgb(206, 194, 175) ;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+
+ul li:hover ul.dropdown{
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.box1{
+    height: 250px;
+    width: 100%;
+    background-color: antiquewhite;
+    position: relative;
+    border-bottom: 1px solid black;
+}
+
+.box1 img{
+    height: 100%;
+    width: 100%;
+}
+
+
+.box1 h1{
+    position: absolute;
+    left: 45%;
+    top: 90px;
+}
+
+.box1 h2{
+    position: absolute;
+    left: 40%;
+    top: 170px;
+}
+
+.main{
+    height: 70vh;
+    width: 100%;
+    background-color:antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1{
+    height: 400px;
+    width: 300px;
+    background-color: rgb(162, 208, 249);
+    margin: 100px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.card1 img{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    
+}
+
+.text{
+    height: 100px;
+    width: 300px;
+    background-color: rgba(251, 2, 2, 0.662);
+    position: absolute;
+    bottom: 0;
+}
+
+.card1 h2{
+    position: absolute;
+    bottom: 50px;
+    font-size: 1.3rem;
+    color: white;
+}
+.card1 h4{
+    position: absolute;
+    bottom: 10px;
+    font-size: 0.7rem;
+    color: white;
+}
+
+
+
+.social{
+    height: 300px;
+    width: 100%;
+    background-color: antiquewhite;
+    border-bottom: 1px solid black;
+    position: relative;
+}
+
+.social h2{
+    position: absolute;
+    bottom: 90px;
+    left: 47%;
+}
+
+.icon{
+    height: 70px;
+    width: 300px;
+    /* background-color: #f9a5a5; */
+    position: absolute;
+    bottom: 10px;
+    left: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon img{
+    height: 40px;
+    
+}
+
+footer{
+    height: 150px;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
